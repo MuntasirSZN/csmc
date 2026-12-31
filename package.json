@@ -42,7 +42,7 @@
     "embla-carousel-react": "^8.6.0",
     "eslint-plugin-react-you-might-not-need-an-effect": "^1.4.1",
     "ioredis": "^6.2.0",
-    "katex": "^0.19.3",
+    "katex": "^0.19.4",
     "ldrs": "^1.1.9",
     "lucide-react": "^1.96.0",
     "motion": "^15.0.3",
